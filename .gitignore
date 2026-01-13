@@ -1,0 +1,42 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+logs/
+*.log
+
+# Build / distribuição
+dist/
+build/
+
+# Environment / configurações sensíveis
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Databases locais
+*.sqlite
+*.db
+
+# Coverage (testes)
+coverage/
+
+# IDEs / editores
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Shell scripts locais (opcional)
+# *.sh
+
+# Outros arquivos temporários
+*.tmp
+*.bak
+*.old
